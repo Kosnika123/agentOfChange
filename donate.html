@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Donate to Agents of Change International. Every gift helps heal brokenness, restore hope, and build a model of love in communities across the world." />
+  <title>Donate | Agents of Change International</title>
+
+  <!-- Anti-flash dark mode script (reads from home page toggle) -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('aci-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./donate.css" />
+  <link rel="shortcut icon" href="/LOGO/hi.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Agents of Change International — Home">
+        <img src="./LOGO/hi.png" alt="ACI Logo" />
+        <div class="nav-logo-text">
+          <span class="name">AGENTS OF CHANGE</span>
+          <span class="sub">International</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="about.html">ABOUT US</a></li>
+          <li><a href="movement.html">MOVEMENT</a></li>
+          <li><a href="radio.html">RADIO</a></li>
+          <li><a href="store.html">STORE</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="nav-donate" aria-current="page">DONATE</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============ HERO ============ -->
+  <section class="donate-hero" aria-label="Donate hero">
+    <div class="donate-hero-bg" aria-hidden="true"></div>
+    <div class="donate-hero-inner">
+      <span class="section-label" style="color:var(--gold);">Make a difference</span>
+      <h1>Every gift <span class="gold">heals</span> a broken world</h1>
+      <p>Every gift you give helps heal brokenness, restore hope, and build a model of love in communities across the world.</p>
+    </div>
+    <div class="donate-hero-line" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ============ BREADCRUMB ============ -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Donate</span>
+    </div>
+  </nav>
+
+
+  <!-- ============ IMPACT STRIP ============ -->
+  <div class="impact-strip" role="region" aria-label="Donation impact">
+    <div class="impact-strip-inner">
+      <div class="impact-point">
+        <!-- Swapped hardcoded hex for variables -->
+        <div class="ip-icon" style="background: var(--gold-tint);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <span>Heal brokenness</span>
+      </div>
+      <div class="ip-divider" aria-hidden="true"></div>
+      <div class="impact-point">
+        <div class="ip-icon" style="background: var(--green-tint);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><polyline points="12 16 12 16"/></svg>
+        </div>
+        <span>Restore hope</span>
+      </div>
+      <div class="ip-divider" aria-hidden="true"></div>
+      <div class="impact-point">
+        <div class="ip-icon" style="background: var(--gold-tint);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <span>Build community</span>
+      </div>
+      <div class="ip-divider" aria-hidden="true"></div>
+      <div class="impact-point">
+        <div class="ip-icon" style="background: var(--green-tint);">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <span>Spread love globally</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ============ DONATION FORM ============ -->
+  <section class="donate-main" aria-labelledby="donate-form-heading">
+    <div class="container">
+      <div class="donate-grid">
+
+        <!-- LEFT: Form -->
+        <div class="donate-form-wrap fade-up">
+          <span class="section-label">Give today</span>
+          <div class="gold-bar"></div>
+          <h2 id="donate-form-heading">Make your donation</h2>
+          <p class="donate-intro">Choose your preferred payment method, complete the form, and send your proof of payment for verification.</p>
+
+          <form class="donate-form" id="donateForm" novalidate aria-label="Donation form">
+
+            <!-- Amount Presets -->
+            <div class="form-group">
+              <label>Donation Amount <span aria-hidden="true">*</span></label>
+              <div class="amount-presets" role="group" aria-label="Preset donation amounts">
+                <button type="button" class="amount-btn" data-amount="10">$10</button>
+                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                <button type="button" class="amount-btn active" data-amount="50">$50</button>
+                <button type="button" class="amount-btn" data-amount="100">$100</button>
+                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                <button type="button" class="amount-btn" data-amount="500">$500</button>
+              </div>
+              <div class="custom-amount-wrap">
+                <span class="amount-prefix" aria-hidden="true">$</span>
+                <input type="number" id="donationAmount" name="donationAmount" placeholder="Or enter custom amount" min="1" value="50" aria-label="Custom donation amount" />
+              </div>
+              <span class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Payment Method -->
+            <div class="form-group">
+              <label>Payment Method <span aria-hidden="true">*</span></label>
+              <div class="payment-methods" role="radiogroup" aria-label="Select payment method">
+
+                <label class="method-card active" for="methodZelle">
+                  <input type="radio" id="methodZelle" name="paymentMethod" value="zelle" checked />
+                  <div class="method-logo zelle-logo" aria-hidden="true">
+                    <svg viewBox="0 0 80 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zelle">
+                      <text x="0" y="22" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#6D1ED4">Zelle</text>
+                    </svg>
+                  </div>
+                  <span class="method-name">Zelle</span>
+                  <div class="method-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                </label>
+
+                <label class="method-card" for="methodCashApp">
+                  <input type="radio" id="methodCashApp" name="paymentMethod" value="cashapp" />
+                  <div class="method-logo cashapp-logo" aria-hidden="true">
+                    <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="28" height="28" rx="6" fill="#00D632"/>
+                      <text x="14" y="20" font-family="Arial" font-size="14" font-weight="700" fill="white" text-anchor="middle">$</text>
+                    </svg>
+                  </div>
+                  <span class="method-name">Cash App</span>
+                  <div class="method-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                </label>
+
+                <label class="method-card" for="methodVenmo">
+                  <input type="radio" id="methodVenmo" name="paymentMethod" value="venmo" />
+                  <div class="method-logo venmo-logo" aria-hidden="true">
+                    <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <rect width="28" height="28" rx="6" fill="#3D95CE"/>
+                      <text x="14" y="20" font-family="Arial" font-size="11" font-weight="700" fill="white" text-anchor="middle">Venmo</text>
+                    </svg>
+                  </div>
+                  <span class="method-name">Venmo</span>
+                  <div class="method-check" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                  </div>
+                </label>
+
+              </div>
+            </div>
+
+            <!-- Payment Instructions (dynamic) -->
+            <div class="payment-instructions" id="paymentInstructions" role="region" aria-live="polite" aria-label="Payment instructions">
+              <div class="pi-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              </div>
+              <div class="pi-text">
+                <strong id="piTitle">Send via Zelle</strong>
+                <p id="piDetail">Kindly make payment to <strong>+1234567890</strong>, then upload your proof of payment below.</p>
+              </div>
+            </div>
+
+            <!-- Personal Info -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="firstName" name="firstName" placeholder="First name" required autocomplete="given-name" />
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="lastName" name="lastName" placeholder="Last name" required autocomplete="family-name" />
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="donorEmail">Email Address <span aria-hidden="true">*</span></label>
+              <input type="email" id="donorEmail" name="donorEmail" placeholder="you@example.com" required autocomplete="email" />
+              <span class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="donorComment">Comment <span class="optional-tag">optional</span></label>
+              <textarea id="donorComment" name="donorComment" rows="3" placeholder="Share why you're giving, or leave a message of support…"></textarea>
+            </div>
+
+            <!-- Proof of Payment Upload -->
+            <div class="form-group">
+              <label for="proofUpload">Screenshot of Payment <span aria-hidden="true">*</span> <span class="optional-tag">for verification</span></label>
+              <div class="file-upload-zone" id="uploadZone" role="button" tabindex="0" aria-label="Upload proof of payment screenshot">
+                <input type="file" id="proofUpload" name="proofUpload" accept="image/*,.pdf" aria-describedby="uploadHint" />
+                <div class="upload-placeholder" id="uploadPlaceholder">
+                  <div class="upload-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6">
+                      <polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/>
+                      <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/>
+                    </svg>
+                  </div>
+                  <p class="upload-primary">Click to upload or drag &amp; drop</p>
+                  <p class="upload-secondary" id="uploadHint">Screenshot or PDF — max 512 MB</p>
+                </div>
+                <div class="upload-preview" id="uploadPreview" hidden>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span id="uploadFileName">file.png</span>
+                  <button type="button" class="upload-remove" id="uploadRemove" aria-label="Remove uploaded file">✕</button>
+                </div>
+              </div>
+              <span class="field-error" role="alert" aria-live="polite" id="uploadError"></span>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="btn btn-gold donate-submit" id="donateSubmitBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <span class="btn-text">Complete donation</span>
+            </button>
+
+            <!-- Success State -->
+            <div class="donate-success" id="donateSuccess" role="alert" aria-live="polite" hidden>
+              <div class="ds-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <div>
+                <strong>Thank you for your generous gift!</strong>
+                <p>We've received your donation submission. Our team will verify your payment and send a confirmation to your email shortly. God bless you.</p>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- RIGHT: Sidebar -->
+        <aside class="donate-sidebar fade-up" aria-label="Donation information">
+
+          <!-- Summary card -->
+          <div class="ds-card ds-summary">
+            <div class="dss-label">Your donation</div>
+            <div class="dss-amount" id="summaryAmount">$50.00</div>
+            <div class="dss-method" id="summaryMethod">via Zelle</div>
+            <div class="dss-divider" aria-hidden="true"></div>
+            <p class="dss-note">100% of your gift goes directly to funding the movement — outreach, radio broadcasting, community leadership, and global expansion.</p>
+          </div>
+
+          <!-- Why give -->
+          <div class="ds-card">
+            <div class="ds-card-label">Why give?</div>
+            <h3>Your gift changes lives</h3>
+            <ul class="why-give-list" role="list">
+              <li>
+                <span class="wg-icon" style="background: var(--gold-tint);" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </span>
+                Fund 24/7 radio broadcasting to the world
+              </li>
+              <li>
+                <span class="wg-icon" style="background: var(--green-tint);" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                </span>
+                Support community outreach programmes
+              </li>
+              <li>
+                <span class="wg-icon" style="background: var(--gold-tint);" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                Expand the movement to new countries
+              </li>
+              <li>
+                <span class="wg-icon" style="background: var(--green-tint);" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </span>
+                Train and equip community leaders
+              </li>
+            </ul>
+          </div>
+
+          <!-- Scripture -->
+          <div class="ds-card ds-scripture">
+            <div class="ds-quote-mark" aria-hidden="true">"</div>
+            <blockquote>Each of you should give what you have decided in your heart to give, not reluctantly or under compulsion, for God loves a cheerful giver.</blockquote>
+            <cite>— 2 Corinthians 9:7</cite>
+          </div>
+
+          <!-- Contact -->
+          <div class="ds-card">
+            <div class="ds-card-label">Questions?</div>
+            <h3>We're here to help</h3>
+            <p style="font-size:13.5px; color: var(--text-muted); line-height:1.7; margin-bottom:1rem;">If you have questions about your donation or need assistance, please reach out to us directly.</p>
+            <a href="mailto:Prince@agentsofchangeinternational.org" class="btn btn-outline" style="display:block; text-align:center; font-size:13px;">Email us</a>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ BOTTOM CTA ============ -->
+  <section class="power" aria-labelledby="donate-cta-heading">
+    <span class="section-label">Get involved</span>
+    <h2 id="donate-cta-heading">
+      Join the movement to<br><span class="gold">empower people</span> and spread love
+    </h2>
+    <p>You have the power to change your circle of influence. See how you can with Agents of Change.</p>
+    <div class="power-btns">
+      <a href="contact.html" class="btn btn-gold">Take action</a>
+      <a href="movement.html" class="btn btn-white">Learn more</a>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-text">AGENTS OF CHANGE <span>INTERNATIONAL</span></span>
+          <p class="tagline">A global movement inspiring people to live the values that can heal our broken world — love, unity, truth, and action.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="movement.html">The movement</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Take action</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="movement.html">Get involved</a></li>
+            <li><a href="radio.html">Listen live</a></li>
+            <li><a href="contact.html">Partner with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Agents of Change International. All rights reserved.</p>
+        <p><a href="privacy.html" style="color:#555;">Privacy policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>

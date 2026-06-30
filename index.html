@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agents of Change International is a global movement inspiring people to heal our broken world through love, unity, truth, and action." />
+  <title>Agents of Change International | A Movement to Heal a Broken World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="shortcut icon" href="/LOGO/hi.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+
+      <a href="index.html" class="nav-logo" aria-label="Agents of Change International — Home">
+        <img src="./LOGO/hi.png" alt="ACI Logo" />
+        <div class="nav-logo-text">
+          <span class="name">AGENTS OF CHANGE</span>
+          <span class="sub">International</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="./about.html" >ABOUT US</a></li>
+          <li><a href="movement.html">MOVEMENT</a></li>
+          <li><a href="./radio.html">RADIO</a></li>
+          <li><a href="https://agents-of-change-international.myshopify.com/collections/all">STORE</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li class="nav-donate-mobile-wrap"><a href="./donate.html" class="nav-donate-mobile">DONATE</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+          <!-- Sun icon (shown in dark mode → click to go light) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <!-- Moon icon (shown in light mode → click to go dark) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <a href="./donate.html" class="nav-donate">DONATE</a>
+      </div>
+
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ============ HERO ============ -->
+<section class="hero" aria-label="Hero">
+  <!-- Background Video -->
+  <video autoplay muted loop playsinline class="hero-video">
+    <source src="./video/vid1.mp4" type="video/mp4">
+    <!-- Fallback for mobile or if video fails -->
+    <img src="fallback-image.jpg" alt="Agents of Change community">
+  </video>
+
+  <!-- Dark overlay so text stays readable -->
+  <div class="hero-overlay"></div>
+
+  <!-- All your content sits above the video -->
+  <div class="hero-content">
+    <div class="hero-tag">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      A global movement
+    </div>
+
+    <h1>
+       A MOVEMENT IN MOTION 
+      TO FIX THIS  <span class="gold">BROKEN WORLD</span>
+    </h1>
+
+    <p class="hero-sub">
+      We are visionaries, truth-seekers, and compassionate changemakers
+      committed to healing our world through love, unity, and brotherhood.
+    </p>
+
+    <div class="hero-btns">
+      <a href="movement.html" class="btn btn-gold">Join the movement</a>
+      <a href="about.html" class="btn btn-outline">Learn more</a>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span></span>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" aria-label="Movement statistics">
+
+    <div class="stat-item">
+      <div class="stat-num" data-count="10000" data-suffix="+" aria-label="10,000+ volunteers needed by 2030">10,000+</div>
+      <div class="stat-label">Volunteers by 2030</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-count="50" aria-label="50 global branches projected by 2030">50</div>
+      <div class="stat-label">Global branches</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-count="1000000" data-suffix="+" aria-label="1 million+ projected followers">1M+</div>
+      <div class="stat-label">Projected followers</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-count="500" data-suffix="+" aria-label="500+ projected global leaders">500+</div>
+      <div class="stat-label">Global leaders</div>
+    </div>
+
+  </section>
+
+
+  <!-- ============ WHO WE ARE ============ -->
+  <section class="who" aria-labelledby="who-heading">
+    <div class="who-inner">
+
+      <div class="who-text fade-up">
+        <span class="section-label">Who we are</span>
+        <div class="gold-bar"></div>
+        <h2 id="who-heading">We make the bad good and the good better</h2>
+        <p>
+          Agents of Change International is more than just a name — it's a global calling.
+          We are a community of visionaries, problem solvers, and truth-seekers committed
+          to healing our world. God first, always.
+        </p>
+        <a href="about.html" class="btn btn-outline">Our story</a>
+      </div>
+
+      <div class="pillars" role="list">
+
+        <article class="pillar fade-up" role="listitem">
+          <div class="pillar-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" style="stroke: var(--gold);" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Love</h3>
+          <p>Love is not love until it's given away. We give freely.</p>
+        </article>
+
+        <article class="pillar fade-up" role="listitem">
+          <div class="pillar-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" style="stroke: var(--green);" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Unity</h3>
+          <p>We are stronger together. Unity is the key to our survival.</p>
+        </article>
+
+        <article class="pillar fade-up" role="listitem">
+          <div class="pillar-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" style="stroke: var(--gold);" aria-hidden="true">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+            </svg>
+          </div>
+          <h3>Truth</h3>
+          <p>We seek the truth and we live it — every single day.</p>
+        </article>
+
+        <article class="pillar fade-up" role="listitem">
+          <div class="pillar-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" style="stroke: var(--green);" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3>Action</h3>
+          <p>Every person has an assignment only they can fulfill. Act now.</p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============ RADIO STRIP ============ -->
+  <div class="radio-strip" role="complementary" aria-label="Radio station">
+    <div class="radio-inner">
+      <div class="radio-left">
+        <div class="radio-pulse" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 18V5l12-2v13" fill="white"/><circle cx="6" cy="18" r="3" fill="white"/><circle cx="18" cy="16" r="3" fill="white"/>
+          </svg>
+        </div>
+        <div class="radio-text">
+          <div class="label">Live — ACI Radio</div>
+          <div class="title">Voices of Change — Broadcasting truth to the world</div>
+        </div>
+      </div>
+      <a href="radio.html" class="btn btn-gold" style="white-space: nowrap;">Listen now</a>
+    </div>
+  </div>
+
+
+  <!-- ============ PRIORITIES ============ -->
+  <section class="priorities" aria-labelledby="priorities-heading">
+
+    <div class="priorities-header fade-up">
+      <span class="section-label">Our priorities</span>
+      <div class="gold-bar"></div>
+      <h2 id="priorities-heading">We are visionaries and problem solvers</h2>
+      <p>From performing arts to community leadership — our work touches every dimension of human flourishing.</p>
+    </div>
+
+    <div class="priorities-grid">
+
+      <article class="priority-card fade-up">
+        <div class="priority-num">01</div>
+        <div class="priority-icon" style="background: var(--gold-tint);">
+          <svg viewBox="0 0 24 24" style="stroke: var(--gold); fill: none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/>
+          </svg>
+        </div>
+        <h3>Performing Arts</h3>
+        <p>Using creative expression to inspire, challenge, and transform hearts and minds across the world.</p>
+      </article>
+
+      <article class="priority-card fade-up">
+        <div class="priority-num">02</div>
+        <div class="priority-icon" style="background: var(--green-tint);">
+          <svg viewBox="0 0 24 24" style="stroke: var(--green); fill: none;" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="23" y1="11" x2="17" y2="11"/><line x1="20" y1="8" x2="20" y2="14"/>
+          </svg>
+        </div>
+        <h3>Community Leadership</h3>
+        <p>Raising up local leaders equipped and empowered to transform their circles of influence.</p>
+      </article>
+
+      <article class="priority-card fade-up">
+        <div class="priority-num">03</div>
+        <div class="priority-icon" style="background: var(--gold-tint);">
+          <svg viewBox="0 0 24 24" style="stroke: var(--gold); fill: none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3>Global Outreach</h3>
+        <p>Building branches across the world — united by shared values, faith, and relentless purpose.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+<!-- ============ WHO ARE AGENTS — Video Showcase ============ -->
+<section class="agents-showcase" aria-labelledby="agents-showcase-heading">
+  <div class="agents-showcase-inner">
+
+    <div class="showcase-header fade-up">
+      <h2 id="agents-showcase-heading">Who are agents of change?</h2>
+      <span class="showcase-label">Our Priorities</span>
+    </div>
+
+    <div class="showcase-grid">
+
+      <!-- LEFT COLUMN -->
+      <div class="showcase-side showcase-left">
+
+        <article class="showcase-card fade-up">
+          <div class="showcase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </div>
+          <p>We are visionaries and problem solvers.</p>
+        </article>
+
+        <article class="showcase-card fade-up">
+          <div class="showcase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M12 3v2M12 19v2M5 12H3M21 12h-2M6.34 6.34l-1.42-1.42M19.07 19.07l-1.42-1.42M6.34 17.66l-1.42 1.42M19.07 4.93l-1.42 1.42"/>
+              <path d="M3 12l3-6 3 6-3 6-3-6z"/>
+              <path d="M15 12l3-6 3 6-3 6-3-6z"/>
+              <line x1="12" y1="6" x2="12" y2="18"/>
+            </svg>
+          </div>
+          <p>We make the bad good and the good better.</p>
+        </article>
+
+      </div>
+
+      <!-- CENTER — Video -->
+      <div class="showcase-video fade-up">
+        <div class="video-wrapper">
+          <!-- Replace with your actual video thumbnail image -->
+          <img src="./Image/agent of change.png" alt="Agents of Change video preview" />
+          
+          <!-- Play button overlay -->
+          <button class="video-play-btn" aria-label="Play video" type="button">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <polygon points="6 4 20 12 6 20 6 4"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="video-caption">
+          <h3>The world is falling apart<br>the time to act is <span class="gold">now!</span></h3>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="showcase-side showcase-right">
+
+        <article class="showcase-card fade-up">
+          <div class="showcase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.74V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.26A7 7 0 0 0 12 2z"/>
+            </svg>
+          </div>
+          <p>We seek the truth and live it.</p>
+        </article>
+
+        <article class="showcase-card fade-up">
+          <div class="showcase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M10 3h4v6h6v4h-6v8h-4v-8H4V9h6z"/>
+            </svg>
+          </div>
+          <p>We keep the main thing, the main thing — <strong>GOD FIRST!</strong></p>
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- ============ POWER OF ONE CTA ============ -->
+  <section class="power" aria-labelledby="power-heading">
+
+    <span class="section-label">Get involved</span>
+
+    <h2 id="power-heading">
+      The <span class="gold">power of one</span><br>
+      can spark global change
+    </h2>
+
+    <p>
+      Whatever gifts God gave you at birth were given to fill a need and solve a problem.
+      This movement needs you — and you need this movement.
+    </p>
+
+    <div class="power-btns">
+      <a href="movement.html" class="btn btn-gold">Join the movement</a>
+      <a href="contact.html" class="btn btn-white">Get in touch</a>
+    </div>
+
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+
+      <div class="footer-top">
+
+        <div class="footer-brand">
+          <span class="footer-logo-text">AGENTS OF CHANGE <span>INTERNATIONAL</span></span>
+          <p class="tagline">
+            A global movement inspiring people to live the values
+            that can heal our broken world — love, unity, truth, and action.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="movement.html">The movement</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Take action</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="movement.html">Get involved</a></li>
+            <li><a href="radio.html">Listen live</a></li>
+            <li><a href="contact.html">Partner with us</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Agents of Change International. All rights reserved.</p>
+        <p><a href="privacy.html" style="color: #555; transition: color 0.2s;">Privacy policy</a></p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+  <script>
+  (function(){
+    var t = localStorage.getItem('aci-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+  })();
+</script>
+
+</body>
+</html>

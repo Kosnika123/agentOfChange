@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ACI Radio — Agents of Change International broadcasting truth, love, and inspiration 7 days a week, 24 hours a day." />
+  <title>Radio | Agents of Change International</title>
+
+  <!-- Anti-flash dark mode script (reads from home page toggle) -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('aci-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./radio.css" />
+  <link rel="shortcut icon" href="/LOGO/hi.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Agents of Change International — Home">
+        <img src="./LOGO/hi.png" alt="ACI Logo" />
+        <div class="nav-logo-text">
+          <span class="name">AGENTS OF CHANGE</span>
+          <span class="sub">International</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="./about.html">ABOUT_US</a></li>
+          <li><a href="movement.html">MOVEMENT</a></li>
+          <!-- Changed #8B6508 to var(--gold-dark) -->
+          <li><a href="./radio.html" aria-current="page" style="color: var(--gold-dark);">RADIO</a></li>
+          <li><a href="https://agents-of-change-international.myshopify.com/collections/all">STORE</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="nav-donate">Donate</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============ RADIO HERO ============ -->
+  <section class="radio-hero" aria-label="ACI Radio">
+    <div class="radio-hero-bg" aria-hidden="true">
+      <div class="rh-circle rh-c1"></div>
+      <div class="rh-circle rh-c2"></div>
+      <div class="rh-circle rh-c3"></div>
+    </div>
+
+    <div class="radio-hero-inner">
+      <div class="live-badge" aria-label="Broadcasting live">
+        <span class="live-dot" aria-hidden="true"></span>
+        LIVE — 7 days a week, 24 hours a day
+      </div>
+
+      <h1>ACI <span class="gold">Radio</span></h1>
+      <p class="radio-hero-sub">Broadcasting truth, love, and inspiration to the world — voices that change lives, one listener at a time.</p>
+
+      <!-- Player UI -->
+      <div class="player-card" role="region" aria-label="Radio player">
+        <div class="player-visual" aria-hidden="true">
+          <div class="vinyl">
+            <div class="vinyl-inner"></div>
+            <div class="vinyl-center"></div>
+          </div>
+          <div class="soundbars" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+
+        <div class="player-info">
+          <div class="player-station">Agents of Change Radio</div>
+          <div class="player-show">Voices of Change — Live Broadcast</div>
+          <div class="player-desc">Broadcasting truth and transformation to listeners across the globe.</div>
+        </div>
+
+        <div class="player-controls">
+          <a href="https://wordupradio.org/" target="_blank" rel="noopener noreferrer" class="btn-listen" aria-label="Listen live on Word Up Radio">
+            <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen Live
+          </a>
+          <div class="player-meta">
+            <span>wordupradio.org</span>
+            <span aria-hidden="true">·</span>
+            <span>24/7 Stream</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============ BREADCRUMB ============ -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Radio</span>
+    </div>
+  </nav>
+
+
+  <!-- ============ STATS BAR ============ -->
+  <div class="radio-stats" role="region" aria-label="Radio statistics">
+    <div class="radio-stat-item">
+      <div class="radio-stat-num">24/7</div>
+      <div class="radio-stat-label">Broadcasting</div>
+    </div>
+    <div class="radio-stat-item">
+      <div class="radio-stat-num">7</div>
+      <div class="radio-stat-label">Days a week</div>
+    </div>
+    <div class="radio-stat-item">
+      <div class="radio-stat-num">1</div>
+      <div class="radio-stat-label">Powerful message</div>
+    </div>
+    <div class="radio-stat-item">
+      <div class="radio-stat-num">∞</div>
+      <div class="radio-stat-label">Lives touched</div>
+    </div>
+  </div>
+
+
+  <!-- ============ ABOUT THE STATION ============ -->
+  <section class="station-about" aria-labelledby="station-heading">
+    <div class="container">
+      <div class="station-inner">
+
+        <div class="station-text fade-up">
+          <span class="section-label">About the station</span>
+          <div class="gold-bar"></div>
+          <h2 id="station-heading">A station with a mission, not just a signal</h2>
+          <p>ACI Radio is the broadcast arm of Agents of Change International — a platform dedicated to amplifying voices of truth, love, and transformation. We don't just fill airtime. Every hour, every programme, every word is intentional.</p>
+          <p>Broadcasting through our partners at <strong>Word Up Radio</strong>, we reach listeners around the clock with content that challenges, inspires, and moves people to action.</p>
+          <a href="https://wordupradio.org/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="margin-top: 1.25rem;">Visit Word Up Radio</a>
+        </div>
+
+        <div class="station-features fade-up">
+          <div class="feature-card">
+            <!-- Changed #FDF8E8 and #C8960C to variables -->
+            <div class="feature-icon" style="background: var(--gold-tint);">
+              <svg viewBox="0 0 24 24" style="stroke: var(--gold); fill:none; stroke-width:1.8;" aria-hidden="true">
+                <circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Live Broadcasts</h3>
+              <p>Real-time programming streaming to listeners around the world, every single day.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <!-- Changed #F0FFF0 and #00BB00 to variables -->
+            <div class="feature-icon" style="background: var(--green-tint);">
+              <svg viewBox="0 0 24 24" style="stroke: var(--green); fill:none; stroke-width:1.8;" aria-hidden="true">
+                <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Truth-Centred Programming</h3>
+              <p>Content rooted in love, unity, and the values that drive the movement forward.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <!-- Changed #FDF8E8 and #C8960C to variables -->
+            <div class="feature-icon" style="background: var(--gold-tint);">
+              <svg viewBox="0 0 24 24" style="stroke: var(--gold); fill:none; stroke-width:1.8;" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Global Reach</h3>
+              <p>From Nigeria to North America — one signal, one message, one movement.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <!-- Changed #F0FFF0 and #00BB00 to variables -->
+            <div class="feature-icon" style="background: var(--green-tint);">
+              <svg viewBox="0 0 24 24" style="stroke: var(--green); fill:none; stroke-width:1.8;" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Movement Programming</h3>
+              <p>Aligned with the ACI mission — every broadcast moves the needle on real-world change.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ PROGRAMMING ============ -->
+  <section class="programming" aria-labelledby="programming-heading">
+    <div class="container">
+      <div class="programming-header fade-up">
+        <span class="section-label">On air</span>
+        <div class="gold-bar"></div>
+        <h2 id="programming-heading">What we broadcast</h2>
+        <p>Programming built to challenge, inspire, and change lives.</p>
+      </div>
+
+      <div class="show-grid">
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#C8960C,#D4A017);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Voices of Love</h3>
+          <p>Stories of compassion, service, and human connection from around the world.</p>
+          <div class="show-tag">Daily</div>
+        </article>
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#00BB00,#00CC00);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+          </div>
+          <h3>Truth Hour</h3>
+          <p>Cutting through the noise — honest conversations on the issues that matter most.</p>
+          <div class="show-tag green">Weekly</div>
+        </article>
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#8B6508,#C8960C);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3>Community Spotlight</h3>
+          <p>Celebrating the change-makers in our local communities doing the quiet work of transformation.</p>
+          <div class="show-tag">Weekly</div>
+        </article>
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#1A1A1A,#3D3D3D);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3>Call to Action</h3>
+          <p>Equipping listeners with the tools, mindset, and motivation to go out and be agents of change.</p>
+          <div class="show-tag">Daily</div>
+        </article>
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#00BB00,#8B6508);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+            </svg>
+          </div>
+          <h3>Worship &amp; Word</h3>
+          <p>Music and messages that uplift the spirit and keep God first in everything we do.</p>
+          <div class="show-tag green">Daily</div>
+        </article>
+
+        <article class="show-card fade-up">
+          <div class="show-icon" style="background: linear-gradient(135deg,#C8960C,#00BB00);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3>Global Movement Report</h3>
+          <p>Updates from ACI branches around the world — what's happening and how you can get involved.</p>
+          <div class="show-tag">Weekly</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ TUNE IN CTA ============ -->
+  <section class="tune-in" aria-labelledby="tunein-heading">
+    <div class="tune-in-inner">
+      <div class="live-badge light" aria-label="On air now">
+        <span class="live-dot" aria-hidden="true"></span>
+        On air now
+      </div>
+      <h2 id="tunein-heading">The world needs to hear <span class="gold">this message</span></h2>
+      <p>Broadcasting 7 days a week, 24 hours a day. Wherever you are in the world — tune in, be inspired, and take action.</p>
+      <div class="tune-btns">
+        <a href="https://wordupradio.org/" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+          Listen on Word Up Radio
+        </a>
+        <a href="contact.html" class="btn btn-white">Partner with us</a>
+      </div>
+      <p class="tune-note">Streaming live at <a href="https://wordupradio.org" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">wordupradio.org</a></p>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-text">AGENTS OF CHANGE <span>INTERNATIONAL</span></span>
+          <p class="tagline">A global movement inspiring people to live the values that can heal our broken world — love, unity, truth, and action.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="movement.html">The movement</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Take action</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="movement.html">Get involved</a></li>
+            <li><a href="radio.html">Listen live</a></li>
+            <li><a href="contact.html">Partner with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Agents of Change International. All rights reserved.</p>
+        <p><a href="privacy.html" style="color:#555;">Privacy policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>

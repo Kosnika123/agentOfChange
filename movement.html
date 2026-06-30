@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The ACI Movement — a movement in motion to fix this broken world by mending broken relationships between people, races, cultures, and religions through love." />
+  <title>The Movement | Agents of Change International</title>
+
+  <!-- Anti-flash dark mode script (reads from home page toggle) -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('aci-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./movement.css" />
+  <link rel="shortcut icon" href="./LOGO/hi.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Agents of Change International — Home">
+        <img src="./LOGO/hi.png" alt="ACI Logo" />
+        <div class="nav-logo-text">
+          <span class="name">AGENTS OF CHANGE</span>
+          <span class="sub">International</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="about.html">ABOUT US</a></li>
+          <!-- Applied active color variable -->
+          <li><a href="movement.html" aria-current="page" style="color: var(--gold-dark);">MOVEMENT</a></li>
+          <li><a href="radio.html">RADIO</a></li>
+          <li><a href="https://agents-of-change-international.myshopify.com/collections/all">STORE</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="nav-donate">DONATE</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============ HERO ============ -->
+  <section class="mvmt-hero" aria-label="Movement hero">
+    <img src="./Image/Type1.jpg" alt="" class="mvmt-hero-photo" aria-hidden="true" />
+    <div class="mvmt-hero-bg" aria-hidden="true">
+      <div class="mh-orb mh-orb1"></div>
+      <div class="mh-orb mh-orb2"></div>
+    </div>
+    <div class="mvmt-hero-inner">
+      <span class="section-label" style="color:var(--green);">The Movement</span>
+      <h1>A movement in motion<br>to fix this <span class="gold">broken world</span></h1>
+      <p>There is an adverse, toxic culture in our world today that's swallowing up innocent children and misinformed adults without their conscious consent or awareness.</p>
+      <div class="mvmt-hero-btns">
+        <a href="contact.html" class="btn btn-gold">Join the movement</a>
+        <a href="radio.html" class="btn btn-outline-white">Listen to ACI Radio</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ BREADCRUMB ============ -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Movement</span>
+    </div>
+  </nav>
+
+
+  <!-- ============ THE PROBLEM ============ -->
+  <section class="problem-section" aria-labelledby="problem-heading">
+    <div class="container">
+
+      <div class="problem-header fade-up">
+        <span class="section-label">The Reality</span>
+        <div class="gold-bar"></div>
+        <h2 id="problem-heading">The problem that needs to be fixed</h2>
+        <p class="problem-lead">We live in a broken world, filled with broken people.</p>
+      </div>
+
+      <div class="problem-grid fade-up">
+        <div class="problem-statement">
+          <ul class="broken-list" role="list">
+            <li>
+              <span class="broken-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </span>
+              We are raised by broken parents
+            </li>
+            <li>
+              <span class="broken-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </span>
+              Governed by broken politicians
+            </li>
+            <li>
+              <span class="broken-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+              </span>
+              We join churches led by broken pastors
+            </li>
+          </ul>
+
+          <blockquote class="problem-quote">
+            From the Crack House to the White House and all in-between, there are broken people everywhere.
+          </blockquote>
+
+          <p class="problem-note">
+            Brokenness occurs when there is a fracture in one or more of our relationships — either with God, with ourselves, with others, or with the world in which we live. The universal problem we face is relational in nature, and we are all plagued by this disease. It is a relational disconnect.
+          </p>
+        </div>
+
+        <div class="broken-people-grid" role="list" aria-label="Types of broken people">
+          <div class="bp-card" role="listitem">
+            <h3>Hurt &amp; Deprived</h3>
+            <ul>
+              <li>Hurt people</li>
+              <li>Deprived people</li>
+              <li>Discouraged people</li>
+            </ul>
+          </div>
+          <div class="bp-card" role="listitem">
+            <h3>Sick &amp; Suffering</h3>
+            <ul>
+              <li>Sick people</li>
+              <li>Hungry people</li>
+              <li>Homeless people</li>
+            </ul>
+          </div>
+          <div class="bp-card" role="listitem">
+            <h3>Rejected &amp; Alone</h3>
+            <ul>
+              <li>Rejected people</li>
+              <li>Poor people</li>
+              <li>Lonely people</li>
+            </ul>
+          </div>
+          <div class="bp-card" role="listitem">
+            <h3>Broken in Character</h3>
+            <ul>
+              <li>Lying people</li>
+              <li>Violent people</li>
+              <li>Immoral people</li>
+            </ul>
+          </div>
+          <div class="bp-card" role="listitem">
+            <h3>Driven by Pride</h3>
+            <ul>
+              <li>Rich &amp; greed driven</li>
+              <li>Arrogant people</li>
+              <li>Racist people</li>
+            </ul>
+          </div>
+          <div class="bp-card" role="listitem">
+            <h3>Lost &amp; Hostile</h3>
+            <ul>
+              <li>Hateful people</li>
+              <li>Godless people</li>
+              <li>Evil people</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============ PHOTO GALLERY ============ -->
+  <section class="mvmt-gallery" aria-label="Movement in action — photo gallery">
+    <div class="container">
+      <div class="gallery-header fade-up">
+        <span class="section-label">In the field</span>
+        <div class="gold-bar"></div>
+        <h2>This is what the movement looks like</h2>
+        <p>Real people, real communities, real change — moments from the ground.</p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <figure class="gallery-item gallery-item-large">
+        <img src="./Image/Type1.jpg" alt="Agents of Change community outreach" loading="lazy" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="./Image/movement-gallery (1).jpg" alt="Volunteers serving the community" loading="lazy" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="./Image/movement-gallery (2).jpg" alt="Agents of Change leadership team" loading="lazy" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="./Image/movement-gallery3.jpg" alt="Community gathering and outreach event" loading="lazy" />
+      </figure>
+      <figure class="gallery-item gallery-item-wide">
+        <img src="./Image/movement-gallery4.jpg" alt="Agents of Change branch members together" loading="lazy" />
+      </figure>
+      <figure class="gallery-item">
+        <img src="./Image/movement-gallery6.jpg" alt="Volunteers in action at a movement event" loading="lazy" />
+      </figure>
+    </div>
+  </section>
+
+
+  <!-- ============ THE SOLUTION ============ -->
+  <section class="solution-section" aria-labelledby="solution-heading">
+    <div class="solution-inner">
+      <div class="container">
+        <div class="solution-grid">
+        <div class="solution-content fade-up">
+          <span class="section-label" style="color:var(--gold);">The Solution</span>
+          <div class="gold-bar"></div>
+          <h2 id="solution-heading">Designed to fix our brokenness</h2>
+
+          <div class="solution-body">
+            <p>God is LOVE <em>(1 John 4:8)</em> and all love comes from Him. Love is a relational word which means that God is a relational God. You were born for relationships — with people, places, and things. God wants all people to develop healthy relationships. You cannot have love outside of a relationship and you cannot grow love outside of a relationship.</p>
+
+            <div class="solution-highlight">
+              <div class="sh-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.6">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                </svg>
+              </div>
+              <p>Love is God's kryptonite — God's nuclear weapon to fix our broken world. When love is in the heart, God is in the heart, and where God lives all fractured relationships are mended.</p>
+            </div>
+
+            <div class="solution-declaration">
+              <p>AGENTS OF CHANGE INTERNATIONAL HAS BEEN ESTABLISHED TO FIX THIS BROKEN WORLD BY MENDING BROKEN RELATIONSHIPS BETWEEN PEOPLE, RACES, CULTURES, AND RELIGIONS.</p>
+              <p class="declaration-close">And <strong class="gold">LOVE</strong> will <strong class="gold">FIND</strong> a way&hellip;</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="solution-photo fade-up">
+          <img src="./Image/movement-gallery6.jpg" alt="Agents of Change living out the solution of love in community" loading="lazy" />
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ THREE PILLARS ============ -->
+  <section class="pillars-section" aria-labelledby="pillars-heading">
+    <div class="container">
+
+      <div class="pillars-header fade-up">
+        <span class="section-label">Who we are &amp; what we do</span>
+        <div class="gold-bar"></div>
+        <h2 id="pillars-heading">Built on three foundations</h2>
+      </div>
+
+      <div class="three-pillars">
+
+        <article class="pillar-block fade-up">
+          <div class="pillar-block-num" aria-hidden="true">01</div>
+          <div class="pillar-block-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+          </div>
+          <h3>Our Purpose</h3>
+          <p>The global culture is toxic and contaminated by humanity's brokenness and dysfunction. Our purpose is to impact this toxic culture in our society by establishing a model of love to replace it — one person, one family, one community, one state, and one country at a time.</p>
+        </article>
+
+        <article class="pillar-block fade-up">
+          <div class="pillar-block-num" aria-hidden="true">02</div>
+          <div class="pillar-block-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3>Our Mission</h3>
+          <p>The world does not need more preachers preaching love. If preaching could have solved the problems of the world, they would have been solved a long time ago. What the world needs are <strong>models</strong> — people willing to show the world what love looks like. Our mission is to <strong>"BE"</strong> what we want others to <strong>"BECOME."</strong> Love is not love until it's given, and love is best expressed through radical acts of kindness.</p>
+        </article>
+
+        <article class="pillar-block fade-up">
+          <div class="pillar-block-num" aria-hidden="true">03</div>
+          <div class="pillar-block-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h3>The Organisation</h3>
+          <p>We are not a church under any denominational order — but an <strong>independent Christian Movement</strong>, governed by Biblical Christian principles. The Movement operates a global internet radio station, the Agents of Change Broadcasting Network (<a href="https://wordupradio.org" target="_blank" rel="noopener noreferrer" style="color:var(--gold);">wordupradio.org</a>), that operates 24/7 on every continent and in every country throughout the world.</p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+  <!-- ============ THE CALL ============ -->
+  <section class="the-call" aria-labelledby="call-heading">
+    <div class="the-call-inner">
+      <div class="call-quote-mark" aria-hidden="true">"</div>
+      <h2 id="call-heading">This movement is not for everyone.</h2>
+      <p class="call-sub">It's only for those who want <span class="gold">MORE</span> — because they realise there is MORE to be had.</p>
+      <div class="call-btns">
+        <a href="contact.html" class="btn btn-gold">Volunteer</a>
+        <a href="donate.html" class="btn btn-outline-white">Donate</a>
+        <a href="store.html" class="btn btn-outline-white">Shop</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ GET INVOLVED STEPS ============ -->
+  <section class="get-involved" aria-labelledby="involved-heading">
+    <div class="container">
+      <div class="involved-header fade-up">
+        <span class="section-label">Take action</span>
+        <div class="gold-bar"></div>
+        <h2 id="involved-heading">How to get involved</h2>
+        <p>Three simple ways to join the movement and start making a difference today.</p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step-card fade-up">
+          <div class="step-num" aria-hidden="true">1</div>
+          <div class="step-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="23" y1="11" x2="17" y2="11"/><line x1="20" y1="8" x2="20" y2="14"/>
+            </svg>
+          </div>
+          <h3>Join as a volunteer</h3>
+          <p>Sign up to become an Agent of Change in your community. Every circle of influence matters.</p>
+          <a href="contact.html" class="step-link">Sign up <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="step-card fade-up">
+          <div class="step-num" aria-hidden="true">2</div>
+          <div class="step-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+            </svg>
+          </div>
+          <h3>Give to the cause</h3>
+          <p>Your donation funds outreach, radio broadcasting, community programmes, and global expansion.</p>
+          <a href="donate.html" class="step-link" style="color:var(--green);">Donate now <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="step-card fade-up">
+          <div class="step-num" aria-hidden="true">3</div>
+          <div class="step-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"/>
+            </svg>
+          </div>
+          <h3>Tune in &amp; spread the word</h3>
+          <p>Listen to ACI Radio 24/7 and share the message with everyone in your circle.</p>
+          <a href="radio.html" class="step-link">Listen live <span aria-hidden="true">→</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ BOTTOM CTA ============ -->
+  <section class="power" aria-labelledby="mvmt-cta-heading">
+    <span class="section-label">Get involved</span>
+    <h2 id="mvmt-cta-heading">
+      Join the movement to<br><span class="gold">empower people</span> and spread love
+    </h2>
+    <p>You have the power to change your circle of influence. See how you can with Agents of Change.</p>
+    <div class="power-btns">
+      <a href="contact.html" class="btn btn-gold">Take action today</a>
+      <a href="about.html" class="btn btn-white">Learn more</a>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-text">AGENTS OF CHANGE <span>INTERNATIONAL</span></span>
+          <p class="tagline">A global movement inspiring people to live the values that can heal our broken world — love, unity, truth, and action.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="movement.html">The movement</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Take action</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="movement.html">Get involved</a></li>
+            <li><a href="radio.html">Listen live</a></li>
+            <li><a href="contact.html">Partner with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Agents of Change International. All rights reserved.</p>
+        <p><a href="privacy.html" style="color:#555;">Privacy policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
+

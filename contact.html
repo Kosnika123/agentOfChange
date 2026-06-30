@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Agents of Change International. We'd love to collaborate, answer questions, or welcome you into the movement." />
+  <title>Contact Us | Agents of Change International</title>
+
+  <!-- Anti-flash dark mode script (reads from home page toggle) -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('aci-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet" href="./contact.css" />
+  <link rel="shortcut icon" href="/LOGO/hi.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" role="banner">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Agents of Change International — Home">
+        <img src="./LOGO/hi.png" alt="ACI Logo" />
+        <div class="nav-logo-text">
+          <span class="name">AGENTS OF CHANGE</span>
+          <span class="sub">International</span>
+        </div>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links" role="list">
+          <li><a href="./about.html">ABOUT_US</a></li>
+          <li><a href="movement.html">MOVEMENT</a></li>
+          <li><a href="./radio.html">RADIO</a></li>
+          <li><a href="https://agents-of-change-international.myshopify.com/collections/all">STORE</a></li>
+          <!-- Changed #8B6508 to var(--gold-dark) -->
+          <li><a href="./contact.html" aria-current="page" style="color: var(--gold-dark);">CONTACT</a></li>
+        </ul>
+      </nav>
+      <a href="donate.html" class="nav-donate">DONATE</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="page-hero contact-hero" aria-label="Contact hero">
+    <div class="page-hero-inner">
+      <span class="section-label">Reach out</span>
+      <h1>LET'S BUILD A <span class="gold">FUTURE TOGETHER </span></h1>
+      <p>Whether you want to join the movement, collaborate, or simply say hello — we'd love to hear from you.</p>
+    </div>
+    <div class="page-hero-line" aria-hidden="true"></div>
+  </section>
+
+
+  <!-- ============ BREADCRUMB ============ -->
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <div class="breadcrumb-inner">
+      <a href="./index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Contact Us</span>
+    </div>
+  </nav>
+
+
+  <!-- ============ CONTACT INFO CARDS ============ -->
+  <section class="contact-info-section" aria-label="Contact information">
+    <div class="container">
+      <div class="contact-info-grid">
+
+        <div class="contact-info-card fade-up">
+          <!-- Changed #FDF8E8 and #C8960C to variables -->
+          <div class="cic-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="cic-label">HQ Address</div>
+          <div class="cic-value">1234 Avada Avenue<br>Avadaville, 11221</div>
+        </div>
+
+        <div class="contact-info-card fade-up">
+          <!-- Changed #F0FFF0 and #00BB00 to variables -->
+          <div class="cic-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div class="cic-label">Email Us</div>
+          <div class="cic-value">
+            <a href="mailto:Prince@agentsofchangeinternational.org">Prince@agentsofchangeinternational.org</a>
+          </div>
+        </div>
+
+        <div class="contact-info-card fade-up">
+          <!-- Changed #FDF8E8 and #C8960C to variables -->
+          <div class="cic-icon" style="background: var(--gold-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.8" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.58 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.72A16 16 0 0 0 16 16.73l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.05z"/>
+            </svg>
+          </div>
+          <div class="cic-label">Telephone</div>
+          <div class="cic-value">
+            <a href="tel:+62123456789">+62 123 456 789</a>
+          </div>
+        </div>
+
+        <div class="contact-info-card fade-up">
+          <!-- Changed #F0FFF0 and #00BB00 to variables -->
+          <div class="cic-icon" style="background: var(--green-tint);">
+            <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="1.8" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div class="cic-label">Office Hours</div>
+          <div class="cic-value">Mon – Fri: 9am – 6pm<br>Weekends by appointment</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ MAIN CONTACT SECTION ============ -->
+  <section class="contact-main" aria-labelledby="contact-form-heading">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- LEFT — Form -->
+        <div class="contact-form-wrap fade-up">
+          <span class="section-label">Send a message</span>
+          <div class="gold-bar"></div>
+          <h2 id="contact-form-heading">We'd love to hear from you</h2>
+          <p class="form-intro">Use the form below and someone from our team will reach out to you shortly.</p>
+
+          <form class="contact-form" id="contactForm" novalidate aria-label="Contact form">
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="fullName" name="fullName" placeholder="e.g. Justin Watson" required autocomplete="name" />
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+1 000 000 0000" autocomplete="tel" />
+              </div>
+              <div class="form-group">
+                <label for="country">Country <span aria-hidden="true">*</span></label>
+                <select id="country" name="country" required>
+                  <option value="" disabled selected>Select your country</option>
+                  <option>Nigeria</option>
+                  <option>United States</option>
+                  <option>United Kingdom</option>
+                  <option>Canada</option>
+                  <option>Ghana</option>
+                  <option>South Africa</option>
+                  <option>Kenya</option>
+                  <option>Australia</option>
+                  <option>Other</option>
+                </select>
+                <span class="field-error" role="alert" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="city">City</label>
+                <input type="text" id="city" name="city" placeholder="Your city" autocomplete="address-level2" />
+              </div>
+              <div class="form-group">
+                <label for="state">State / Region</label>
+                <input type="text" id="state" name="state" placeholder="Your state or region" autocomplete="address-level1" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span aria-hidden="true">*</span></label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>What's this about?</option>
+                <option value="join">I want to become an Agent of Change</option>
+                <option value="collaborate">Collaboration / Partnership</option>
+                <option value="donate">Donation inquiry</option>
+                <option value="radio">Radio / Media</option>
+                <option value="branch">Starting a branch</option>
+                <option value="general">General inquiry</option>
+              </select>
+              <span class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us what's on your mind..." required></textarea>
+              <span class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <div class="form-check">
+              <input type="checkbox" id="agentCheck" name="agentCheck" />
+              <label for="agentCheck">I want to become an Agent of Change</label>
+            </div>
+
+            <button type="submit" class="btn btn-gold form-submit" id="submitBtn">
+              <span class="btn-text">Send message</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+              </svg>
+            </button>
+
+            <div class="form-success" id="formSuccess" role="alert" aria-live="polite" hidden>
+              <!-- Changed #00BB00 to var(--green) -->
+              <svg viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <div>
+                <strong>Message sent!</strong>
+                <p>Thank you for reaching out. Someone from our team will get back to you shortly.</p>
+              </div>
+            </div>
+
+          </form>
+        </div>
+
+        <!-- RIGHT — Sidebar -->
+        <aside class="contact-sidebar fade-up" aria-label="Additional contact options">
+
+          <div class="sidebar-card">
+            <h3>Let's collaborate</h3>
+            <p>We're always open to partnerships, sponsorships, and creative collaborations that align with our mission of love, unity, and truth.</p>
+            <a href="mailto:Prince@agentsofchangeinternational.org" class="btn btn-outline" style="width:100%; text-align:center; display:block;">Email us directly</a>
+          </div>
+
+          <div class="sidebar-card" style="background: var(--charcoal);">
+            <div class="sc-label" style="color:var(--gold);">Join the movement</div>
+            <h3 style="color:var(--white);">Become an Agent of Change</h3>
+            <p style="color:var(--text-on-dark);">Every person has a role to play. Find out how you can be part of something bigger than yourself.</p>
+            <a href="movement.html" class="btn btn-gold" style="width:100%; text-align:center; display:block;">Get involved</a>
+          </div>
+
+          <div class="sidebar-card">
+            <div class="sc-label">Follow us</div>
+            <h3>Stay connected</h3>
+            <p>Follow our journey and stay updated on the movement's progress around the world.</p>
+            <div class="social-links">
+              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                Facebook
+              </a>
+              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                Twitter
+              </a>
+              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+                YouTube
+              </a>
+              <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738a.36.36 0 0 1 .083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0z"/></svg>
+                Pinterest
+              </a>
+            </div>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============ CTA STRIP ============ -->
+  <section class="power" aria-labelledby="contact-cta-heading">
+    <span class="section-label">Get involved</span>
+    <h2 id="contact-cta-heading">
+      Join the movement to<br><span class="gold">empower people</span> and spread love
+    </h2>
+    <p>You have the power to change your circle of influence. See how you can with Agents of Change.</p>
+    <div class="power-btns">
+      <a href="movement.html" class="btn btn-gold">Take action</a>
+      <a href="donate.html" class="btn btn-white">Donate</a>
+    </div>
+  </section>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-text">AGENTS OF CHANGE <span>INTERNATIONAL</span></span>
+          <p class="tagline">A global movement inspiring people to live the values that can heal our broken world — love, unity, truth, and action.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="movement.html">The movement</a></li>
+            <li><a href="radio.html">Radio</a></li>
+            <li><a href="store.html">Store</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Take action</h4>
+          <ul>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="movement.html">Get involved</a></li>
+            <li><a href="radio.html">Listen live</a></li>
+            <li><a href="contact.html">Partner with us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Agents of Change International. All rights reserved.</p>
+        <p><a href="privacy.html" style="color:#555;">Privacy policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+
+</body>
+</html>
