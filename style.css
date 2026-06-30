@@ -504,6 +504,12 @@ a { text-decoration: none; color: inherit; }
 @media (max-width: 768px) {
   /* .hero-video { display: none; } */
   .hero { background: var(--offwhite) url('fallback-image.jpg') center/cover no-repeat; }
+  .hero-content h1{
+    font-size: 2rem;
+  }
+  .hero-content h2{
+    font-size: 1.5rem;
+  }
 }
 /* ============================================
    STATS BAR
